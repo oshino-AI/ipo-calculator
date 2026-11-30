@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T04:44+09:00",
+ "updatedAt": "2026-11-30T17:26+09:00",
  "warnings": [
   "에이엔에이치스트럭쳐: 상세 읽기 실패 (ValueError)",
   "케이엠에프: 상세 읽기 실패 (ValueError)",
@@ -379,7 +379,10 @@
      "name": "우리투자증권",
      "limit": 90000
     }
-   ]
+   ],
+   "price": 2000,
+   "instCompetition": "1150.14:1",
+   "lockupPct": 0.0
   },
   {
    "no": 2343,
@@ -405,7 +408,11 @@
     }
    ],
    "floatShares": 4021887,
-   "floatPct": 37.95
+   "floatPct": 37.95,
+   "listDate": "2026-12-11",
+   "price": 16500,
+   "instCompetition": "933.57:1",
+   "lockupPct": 1.78
   },
   {
    "no": 2350,
@@ -587,7 +594,16 @@
    "instCompetition": "173.42:1",
    "lockupPct": 0.57,
    "subCompetition": "0.49:1",
-   "proportional": "1:1"
+   "proportional": "1:1",
+   "open38": 14050,
+   "close38": 13690,
+   "open": 14050,
+   "high": 17500,
+   "low": 13440,
+   "close": 13520,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": true
   },
   {
    "no": 2321,
