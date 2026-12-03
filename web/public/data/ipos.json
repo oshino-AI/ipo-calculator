@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T06:38+09:00",
+ "updatedAt": "2026-12-03T11:51+09:00",
  "warnings": [
   "에이엔에이치스트럭쳐: 상세 읽기 실패 (ValueError)",
   "케이엠에프: 상세 읽기 실패 (ValueError)",
@@ -34,6 +34,30 @@
    ],
    "floatShares": 11658971,
    "floatPct": 37.71
+  },
+  {
+   "no": 2365,
+   "name": "BNK스팩4호",
+   "market": "코스닥",
+   "code": "0259N0",
+   "industry": "그 외 기타 금융 지원 서비스업",
+   "subStart": "2027-01-11",
+   "subEnd": "2027-01-12",
+   "demandStart": "2027-01-05",
+   "demandEnd": "2027-01-06",
+   "allocDate": "2027-01-14",
+   "payDate": "2027-01-14",
+   "refundDate": "2027-01-14",
+   "bandLow": 2000,
+   "bandHigh": 2000,
+   "depositRate": 100,
+   "offerShares": 7500000,
+   "underwriters": [
+    {
+     "name": "BNK투자증권",
+     "limit": 225000
+    }
+   ]
   },
   {
    "no": 2363,
@@ -492,7 +516,15 @@
    "lockupPct": 0.0,
    "listDate": "2026-12-03",
    "subCompetition": "253:1",
-   "proportional": "506:1"
+   "proportional": "506:1",
+   "open38": 2400,
+   "open": 2400,
+   "high": 2705,
+   "low": 1876,
+   "close": 1886,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": false
   },
   {
    "no": 2345,
