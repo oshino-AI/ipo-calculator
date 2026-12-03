@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:51+09:00",
+ "updatedAt": "2026-12-03T17:55+09:00",
  "warnings": [
   "에이엔에이치스트럭쳐: 상세 읽기 실패 (ValueError)",
   "케이엠에프: 상세 읽기 실패 (ValueError)",
@@ -165,7 +165,9 @@
      "name": "NH투자증권",
      "limit": 28000
     }
-   ]
+   ],
+   "floatShares": 2816000,
+   "floatPct": 24.99
   },
   {
    "no": 2360,
@@ -267,7 +269,9 @@
      "name": "한국투자증권",
      "limit": 11000
     }
-   ]
+   ],
+   "floatShares": 5841640,
+   "floatPct": 40.12
   },
   {
    "no": 2353,
@@ -406,7 +410,9 @@
    ],
    "price": 2000,
    "instCompetition": "1150.14:1",
-   "lockupPct": 0.0
+   "lockupPct": 0.0,
+   "subCompetition": "291:1",
+   "proportional": "291:1"
   },
   {
    "no": 2343,
@@ -436,7 +442,9 @@
    "listDate": "2026-12-11",
    "price": 16500,
    "instCompetition": "933.57:1",
-   "lockupPct": 1.78
+   "lockupPct": 1.78,
+   "subCompetition": "523.63:1",
+   "proportional": "1047:1"
   },
   {
    "no": 2350,
@@ -520,11 +528,11 @@
    "open38": 2400,
    "open": 2400,
    "high": 2705,
-   "low": 1876,
-   "close": 1886,
+   "low": 1870,
+   "close": 1871,
    "priceCheck": false,
    "priceSource": "naver",
-   "priceFinal": false
+   "priceFinal": true
   },
   {
    "no": 2345,
