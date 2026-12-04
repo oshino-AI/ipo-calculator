@@ -1,6 +1,7 @@
 {
- "updatedAt": "2026-12-03T22:00+09:00",
+ "updatedAt": "2026-12-04T10:07+09:00",
  "warnings": [
+  "이노보테라퓨틱스: 상세 읽기 실패 (ValueError)",
   "에이엔에이치스트럭쳐: 상세 읽기 실패 (ValueError)",
   "케이엠에프: 상세 읽기 실패 (ValueError)",
   "아델: 상세 읽기 실패 (ValueError)",
@@ -532,7 +533,8 @@
    "close": 1871,
    "priceCheck": false,
    "priceSource": "naver",
-   "priceFinal": true
+   "priceFinal": true,
+   "close38": 1872
   },
   {
    "no": 2345,
