@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:09+09:00",
+ "updatedAt": "2026-12-08T19:57+09:00",
  "warnings": [
   "마더스제약: 상세 읽기 실패 (ValueError)",
   "이노보테라퓨틱스: 상세 읽기 실패 (ValueError)",
@@ -68,6 +68,30 @@
    ],
    "floatShares": 11658971,
    "floatPct": 37.71
+  },
+  {
+   "no": 2361,
+   "name": "이나인페이",
+   "market": "코스닥",
+   "code": "0013H0",
+   "industry": "금융 지원 서비스업",
+   "subStart": "2027-01-19",
+   "subEnd": "2027-01-20",
+   "demandStart": "2027-01-08",
+   "demandEnd": "2027-01-14",
+   "allocDate": "2027-01-22",
+   "payDate": "2027-01-22",
+   "refundDate": "2027-01-22",
+   "bandLow": 7500,
+   "bandHigh": 10500,
+   "depositRate": 50,
+   "offerShares": 6400000,
+   "underwriters": [
+    {
+     "name": "한국투자증권",
+     "limit": 31000
+    }
+   ]
   },
   {
    "no": 2360,
@@ -146,30 +170,6 @@
     {
      "name": "유안타증권",
      "limit": 1500
-    }
-   ]
-  },
-  {
-   "no": 2361,
-   "name": "이나인페이",
-   "market": "코스닥",
-   "code": "0013H0",
-   "industry": "금융 지원 서비스업",
-   "subStart": "2026-12-16",
-   "subEnd": "2026-12-17",
-   "demandStart": "2026-12-07",
-   "demandEnd": "2026-12-11",
-   "allocDate": "2026-12-21",
-   "payDate": "2026-12-21",
-   "refundDate": "2026-12-21",
-   "bandLow": 7500,
-   "bandHigh": 10500,
-   "depositRate": 50,
-   "offerShares": 6400000,
-   "underwriters": [
-    {
-     "name": "한국투자증권",
-     "limit": 31000
     }
    ]
   },
@@ -291,7 +291,7 @@
    "bandLow": 10000,
    "bandHigh": 13000,
    "depositRate": 50,
-   "offerShares": 3000000,
+   "offerShares": 2400000,
    "underwriters": [
     {
      "name": "한국투자증권",
@@ -303,7 +303,11 @@
     }
    ],
    "floatShares": 5474628,
-   "floatPct": 37.5
+   "floatPct": 37.5,
+   "listDate": "2026-12-21",
+   "price": 8000,
+   "instCompetition": "83.81:1",
+   "lockupPct": 0.08
   },
   {
    "no": 2358,
@@ -321,7 +325,7 @@
    "bandLow": 12300,
    "bandHigh": 16600,
    "depositRate": 50,
-   "offerShares": 1000000,
+   "offerShares": 850000,
    "underwriters": [
     {
      "name": "대신증권",
@@ -329,7 +333,11 @@
     }
    ],
    "floatShares": 3322710,
-   "floatPct": 38.88
+   "floatPct": 38.88,
+   "listDate": "2026-12-18",
+   "price": 10000,
+   "instCompetition": "74.28:1",
+   "lockupPct": 0.0
   },
   {
    "no": 2359,
