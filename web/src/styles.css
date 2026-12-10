@@ -378,6 +378,12 @@ main {
   font-weight: 600;
 }
 
+.list-head-side {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 .list-head.spaced {
   margin-top: 16px;
 }

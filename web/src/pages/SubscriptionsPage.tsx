@@ -95,7 +95,11 @@ export function SubscriptionsPage({ onOpen, query, onQueryChange, metric, onMetr
                   {shortBroker(record.broker)} · {record.qty}주
                 </span>
               </span>
-              <span className={`row-side num strong ${label.tone}`}>{label.text}</span>
+              {/* 청약 정보의 상장 완료 목록처럼 상장일 아래에 수익률(수익금) 배지를 단다. */}
+              <span className="row-side num">
+                {fullDate(ipo?.listDate)}
+                <small className={`gap ${label.tone}`}>{label.text}</small>
+              </span>
             </button>
           </li>
         );
@@ -152,7 +156,9 @@ export function SubscriptionsPage({ onOpen, query, onQueryChange, metric, onMetr
         <>
           <div className="list-head spaced">
             <span>지난 청약</span>
-            {metricHead}
+            <span className="list-head-side">
+              상장일 / {metricHead}
+            </span>
           </div>
           {renderPast(past)}
         </>
