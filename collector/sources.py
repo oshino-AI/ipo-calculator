@@ -239,8 +239,20 @@ def parse_detail(doc, no: int) -> dict:
     }
 
 
+class NotFound(Exception):
+    """38이 상세 페이지를 지웠다. 철회된 종목에서 이렇게 된다."""
+
+
+def is_missing_page(doc) -> bool:
+    """지워진 종목의 상세 페이지는 표 없이 '해당 정보가 없습니다' 알림 스크립트만 돌려준다."""
+    return "해당 정보가 없습니다" in doc.text_content() and not doc.xpath("//table")
+
+
 def fetch_detail(no: int) -> dict:
-    return parse_detail(_get_38({"o": "v", "no": no}), no)
+    doc = _get_38({"o": "v", "no": no})
+    if is_missing_page(doc):
+        raise NotFound(no)
+    return parse_detail(doc, no)
 
 
 # ── 시세 ────────────────────────────────────────────────

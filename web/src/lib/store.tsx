@@ -59,14 +59,24 @@ export function useStore(): Store {
   return store;
 }
 
-function normalizeData(data: IpoData): IpoData {
+/** 철회 종목은 앱 어디에도 보이지 않도록 여기서 빼고, 번호만 따로 남긴다. */
+export function normalizeData(data: IpoData): IpoData {
+  const active = data.ipos.filter((ipo) => !ipo.withdrawn);
   return {
     ...data,
-    ipos: data.ipos.map((ipo) => ({
+    withdrawnNos: data.ipos.filter((ipo) => ipo.withdrawn).map((ipo) => ipo.no),
+    ipos: active.map((ipo) => ({
       ...ipo,
       underwriters: ipo.underwriters?.map((u) => ({ ...u, name: brokerKey(u.name) })),
     })),
   };
+}
+
+/** 철회된 종목의 청약 기록. 철회되면 청약 자체가 성립하지 않으므로 지운다. */
+export function withdrawnRecords(records: SubRecord[], withdrawnNos: number[] | undefined): SubRecord[] {
+  if (!withdrawnNos?.length) return [];
+  const gone = new Set(withdrawnNos);
+  return records.filter((r) => gone.has(r.ipoNo));
 }
 
 
@@ -223,6 +233,18 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       () => setSaveFailed(true),
     );
   }, [settings, records]);
+
+  // 철회된 종목의 청약 기록을 지운다. 이 기기와 계정(로그인한 경우) 모두에서 지운다.
+  // 계정 기록을 합치는 중에는 기다렸다가, 합친 뒤 받은 기록에서 지운다.
+  useEffect(() => {
+    if (!ready || cloudState === "merging") return;
+    const gone = withdrawnRecords(records, data?.withdrawnNos);
+    if (gone.length === 0) return;
+    const ids = new Set(gone.map((r) => r.id));
+    setRecords((list) => list.filter((r) => !ids.has(r.id)));
+    for (const r of gone) cloudWrite((cloud, uid) => cloud.removeRecord(uid, r.id));
+    setCloudNotice(`철회된 종목의 청약 기록 ${gone.length}건을 지웠어요.`);
+  }, [ready, cloudState, records, data, cloudWrite]);
 
   const ipoByNo = useMemo(() => new Map((data?.ipos ?? []).map((i) => [i.no, i])), [data]);
 

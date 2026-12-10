@@ -30,6 +30,46 @@ def is_settled(ipo: dict, today: str) -> bool:
     return (datetime.fromisoformat(today) - datetime.fromisoformat(list_date)).days > SETTLED_DAYS
 
 
+GONE_RUNS = 2  # 철회로 보려면 연속으로 이만큼 사라진 상태여야 한다. 사이트의 일시적인 오류로 지우지 않기 위해서다.
+
+
+def note_missing(ipo: dict, listed: set[int], warnings: list[str]) -> None:
+    """38에서 상세 페이지가 지워진 종목을 철회로 표시할지 정한다.
+
+    잘못 판단하면 앱이 사용자의 청약 기록까지 지우므로 아래를 모두 만족할 때만 철회로 본다.
+    - 상세 페이지가 '해당 정보가 없습니다'로 지워졌다 (호출한 쪽에서 확인)
+    - 청약 일정표와 신규상장 목록 어디에도 없다
+    - 시초가가 없다 (한 번도 거래되지 않았다)
+    - 위 상태가 GONE_RUNS번 연속으로 확인됐다
+    """
+    if ipo["no"] in listed or ipo.get("open"):
+        ipo.pop("goneCount", None)
+        return
+    ipo["goneCount"] = ipo.get("goneCount", 0) + 1
+    if ipo["goneCount"] >= GONE_RUNS and not ipo.get("withdrawn"):
+        ipo["withdrawn"] = True
+        warnings.append(f"{ipo.get('name', ipo['no'])}: 38에서 사라져 철회로 표시")
+
+
+FOLLOWING_DATES = ("subEnd", "allocDate", "payDate", "refundDate", "listDate")
+
+
+def apply_detail(old: dict, detail: dict) -> dict:
+    """상세 페이지 값을 합친다. 청약 시작일이 바뀌었으면 그 뒤 일정은 새 값으로 바꾼다.
+
+    일정이 미뤄지면 38은 상장일 등을 비워 두기도 하는데, merge는 빈 값이면 옛 값을 남긴다.
+    옛 상장일이 남으면 아직 청약도 안 한 종목이 상장 예정이나 상장 완료에 뜨므로 비워진 값도 그대로 따른다.
+    """
+    merged = merge(old, detail)
+    if old.get("subStart") and detail.get("subStart") and old["subStart"] != detail["subStart"]:
+        for key in FOLLOWING_DATES:
+            if detail.get(key):
+                merged[key] = detail[key]
+            else:
+                merged.pop(key, None)
+    return merged
+
+
 def merge(old: dict, new: dict) -> dict:
     """새 값이 비어 있으면 이전 값을 지킨다. 사이트 구조가 잠깐 바뀌어도 데이터가 지워지지 않는다."""
     merged = dict(old)
@@ -91,16 +131,26 @@ def collect(pages: int, now: datetime) -> dict:
     for row in schedule + listings:
         base[row["no"]] = merge(base.get(row["no"], {}), row)
 
+    listed = {row["no"] for row in schedule + listings}
     warnings: list[str] = []
     failed = attempted = 0
     for no, ipo in base.items():
+        # 철회로 표시된 종목은 목록에 다시 올라오기 전까지 더 읽지 않는다.
+        if ipo.get("withdrawn") and no not in listed:
+            continue
         if not is_settled(ipo, today):
             attempted += 1
             try:
                 detail = sources.fetch_detail(no)
                 if not detail["underwriters"] and not detail["subStart"]:
                     raise ValueError("상세 항목이 비어 있음")
-                base[no] = ipo = merge(ipo, detail)
+                base[no] = ipo = apply_detail(ipo, detail)
+                # 다시 확인되면 철회 표시를 거둔다.
+                ipo.pop("goneCount", None)
+                ipo.pop("withdrawn", None)
+            except sources.NotFound:
+                note_missing(ipo, listed, warnings)
+                continue
             except Exception as e:
                 failed += 1
                 warnings.append(f"{ipo.get('name', no)}: 상세 읽기 실패 ({e.__class__.__name__})")

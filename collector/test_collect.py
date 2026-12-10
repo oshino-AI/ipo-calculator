@@ -80,5 +80,50 @@ class Merge(unittest.TestCase):
                          {"price": 100, "code": "B"})
 
 
+class Withdrawn(unittest.TestCase):
+    def ipo(self, **kw):
+        return {"no": 7, "name": "테스트", **kw}
+
+    def test_marked_only_after_two_runs(self):
+        ipo, warnings = self.ipo(), []
+        collect.note_missing(ipo, set(), warnings)
+        self.assertNotIn("withdrawn", ipo)
+        collect.note_missing(ipo, set(), warnings)
+        self.assertTrue(ipo["withdrawn"])
+        self.assertEqual(len(warnings), 1)
+
+    def test_never_marked_while_still_listed(self):
+        ipo = self.ipo()
+        for _ in range(3):
+            collect.note_missing(ipo, {7}, [])
+        self.assertNotIn("withdrawn", ipo)
+
+    def test_never_marked_once_traded(self):
+        ipo = self.ipo(open=12000)
+        for _ in range(3):
+            collect.note_missing(ipo, set(), [])
+        self.assertNotIn("withdrawn", ipo)
+
+    def test_missing_page_detection(self):
+        gone = lxml.html.fromstring("<html><script>alert('해당 정보가 없습니다.');</script></html>")
+        normal = lxml.html.fromstring("<table><tr><td>공모청약일</td><td>2026.12.14~12.15</td></tr></table>")
+        self.assertTrue(sources.is_missing_page(gone))
+        self.assertFalse(sources.is_missing_page(normal))
+
+
+class Reschedule(unittest.TestCase):
+    def test_moved_subscription_clears_stale_list_date(self):
+        old = {"subStart": "2026-11-24", "subEnd": "2026-11-25", "listDate": "2026-12-03", "price": 10000}
+        new = {"subStart": "2026-12-14", "subEnd": "2026-12-15", "listDate": None, "price": None}
+        r = collect.apply_detail(old, new)
+        self.assertEqual((r["subStart"], r["subEnd"], r.get("listDate"), r["price"]),
+                         ("2026-12-14", "2026-12-15", None, 10000))
+
+    def test_same_subscription_keeps_old_values(self):
+        old = {"subStart": "2026-12-14", "listDate": "2026-12-22"}
+        r = collect.apply_detail(old, {"subStart": "2026-12-14", "listDate": None})
+        self.assertEqual(r["listDate"], "2026-12-22")
+
+
 if __name__ == "__main__":
     unittest.main()
