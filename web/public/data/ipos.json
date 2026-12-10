@@ -1,15 +1,6 @@
 {
- "updatedAt": "2026-12-10T10:11+09:00",
- "warnings": [
-  "마더스제약: 상세 읽기 실패 (ValueError)",
-  "이노보테라퓨틱스: 상세 읽기 실패 (ValueError)",
-  "에이엔에이치스트럭쳐: 상세 읽기 실패 (ValueError)",
-  "케이엠에프: 상세 읽기 실패 (ValueError)",
-  "아델: 상세 읽기 실패 (ValueError)",
-  "에스에프씨(유가): 상세 읽기 실패 (ValueError)",
-  "씨앤엠: 상세 읽기 실패 (ValueError)",
-  "제이앤티지: 상세 읽기 실패 (ValueError)"
- ],
+ "updatedAt": "2026-12-10T19:37+09:00",
+ "warnings": [],
  "ipos": [
   {
    "no": 2364,
@@ -269,7 +260,7 @@
    "bandLow": 8000,
    "bandHigh": 11000,
    "depositRate": 50,
-   "offerShares": 2200000,
+   "offerShares": 2000000,
    "underwriters": [
     {
      "name": "한국투자증권",
@@ -277,7 +268,11 @@
     }
    ],
    "floatShares": 5841640,
-   "floatPct": 40.12
+   "floatPct": 40.12,
+   "listDate": "2026-12-22",
+   "price": 6000,
+   "instCompetition": "217.02:1",
+   "lockupPct": 1.85
   },
   {
    "no": 2353,
@@ -341,7 +336,9 @@
    "listDate": "2026-12-18",
    "price": 10000,
    "instCompetition": "74.28:1",
-   "lockupPct": 0.0
+   "lockupPct": 0.0,
+   "subCompetition": "5.22:1",
+   "proportional": "10:1"
   },
   {
    "no": 2359,
@@ -371,7 +368,8 @@
     }
    ],
    "floatShares": 6905080,
-   "floatPct": 46.53
+   "floatPct": 46.53,
+   "goneCount": 1
   },
   {
    "no": 2351,
@@ -397,7 +395,8 @@
     }
    ],
    "floatShares": 3600652,
-   "floatPct": 25.46
+   "floatPct": 25.46,
+   "goneCount": 1
   },
   {
    "no": 2354,
@@ -485,7 +484,8 @@
     }
    ],
    "floatShares": 3045747,
-   "floatPct": 29.49
+   "floatPct": 29.49,
+   "goneCount": 1
   },
   {
    "no": 2340,
@@ -509,7 +509,8 @@
      "name": "IBK투자증권",
      "limit": 30000
     }
-   ]
+   ],
+   "goneCount": 1
   },
   {
    "no": 2357,
@@ -579,7 +580,8 @@
    ],
    "listDate": "2026-12-02",
    "floatShares": 7861700,
-   "floatPct": 36.29
+   "floatPct": 36.29,
+   "goneCount": 1
   },
   {
    "no": 2349,
@@ -614,7 +616,8 @@
    ],
    "floatShares": 4895920,
    "floatPct": 24.17,
-   "listDate": "2026-11-27"
+   "listDate": "2026-11-27",
+   "goneCount": 1
   },
   {
    "no": 2352,
@@ -724,7 +727,8 @@
     }
    ],
    "floatShares": 13473501,
-   "floatPct": 45.75
+   "floatPct": 45.75,
+   "goneCount": 1
   },
   {
    "no": 2347,
@@ -754,7 +758,8 @@
     }
    ],
    "floatShares": 5482794,
-   "floatPct": 28.98
+   "floatPct": 28.98,
+   "goneCount": 1
   },
   {
    "no": 2334,
