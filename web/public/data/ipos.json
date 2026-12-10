@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-10T19:37+09:00",
- "warnings": [],
+ "updatedAt": "2026-12-10T20:46+09:00",
+ "warnings": [
+  "마더스제약: 38에서 사라져 철회로 표시",
+  "이노보테라퓨틱스: 38에서 사라져 철회로 표시",
+  "에이엔에이치스트럭쳐: 38에서 사라져 철회로 표시",
+  "케이엠에프: 38에서 사라져 철회로 표시",
+  "아델: 38에서 사라져 철회로 표시",
+  "에스에프씨(유가): 38에서 사라져 철회로 표시",
+  "씨앤엠: 38에서 사라져 철회로 표시",
+  "제이앤티지: 38에서 사라져 철회로 표시"
+ ],
  "ipos": [
   {
    "no": 2364,
@@ -369,7 +378,8 @@
    ],
    "floatShares": 6905080,
    "floatPct": 46.53,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2351,
@@ -396,7 +406,8 @@
    ],
    "floatShares": 3600652,
    "floatPct": 25.46,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2354,
@@ -485,7 +496,8 @@
    ],
    "floatShares": 3045747,
    "floatPct": 29.49,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2340,
@@ -510,7 +522,8 @@
      "limit": 30000
     }
    ],
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2357,
@@ -581,7 +594,8 @@
    "listDate": "2026-12-02",
    "floatShares": 7861700,
    "floatPct": 36.29,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2349,
@@ -617,7 +631,8 @@
    "floatShares": 4895920,
    "floatPct": 24.17,
    "listDate": "2026-11-27",
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2352,
@@ -728,7 +743,8 @@
    ],
    "floatShares": 13473501,
    "floatPct": 45.75,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2347,
@@ -759,7 +775,8 @@
    ],
    "floatShares": 5482794,
    "floatPct": 28.98,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2334,
