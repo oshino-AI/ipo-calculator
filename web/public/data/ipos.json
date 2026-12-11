@@ -1,6 +1,8 @@
 {
- "updatedAt": "2026-12-12T00:09+09:00",
- "warnings": [],
+ "updatedAt": "2026-12-12T04:56+09:00",
+ "warnings": [
+  "KTE: 38에서 사라져 철회로 표시"
+ ],
  "ipos": [
   {
    "no": 2364,
@@ -191,7 +193,8 @@
    ],
    "floatShares": 2816000,
    "floatPct": 24.99,
-   "goneCount": 1
+   "goneCount": 2,
+   "withdrawn": true
   },
   {
    "no": 2341,
