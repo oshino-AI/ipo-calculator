@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:59+09:00",
+ "updatedAt": "2026-12-11T12:58+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -306,7 +306,9 @@
    "listDate": "2026-12-21",
    "price": 8000,
    "instCompetition": "83.81:1",
-   "lockupPct": 0.08
+   "lockupPct": 0.08,
+   "subCompetition": "1.60:1",
+   "proportional": "3:1"
   },
   {
    "no": 2358,
@@ -460,7 +462,15 @@
    "instCompetition": "933.57:1",
    "lockupPct": 1.78,
    "subCompetition": "523.63:1",
-   "proportional": "1047:1"
+   "proportional": "1047:1",
+   "open38": 40150,
+   "open": 40150,
+   "high": 54100,
+   "low": 38000,
+   "close": 48050,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": false
   },
   {
    "no": 2350,
