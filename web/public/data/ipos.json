@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T12:58+09:00",
+ "updatedAt": "2026-12-12T00:09+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -190,7 +190,8 @@
     }
    ],
    "floatShares": 2816000,
-   "floatPct": 24.99
+   "floatPct": 24.99,
+   "goneCount": 1
   },
   {
    "no": 2341,
@@ -208,7 +209,7 @@
    "bandLow": 9700,
    "bandHigh": 12200,
    "depositRate": 50,
-   "offerShares": 2200000,
+   "offerShares": 1760000,
    "underwriters": [
     {
      "name": "삼성증권",
@@ -216,7 +217,8 @@
     }
    ],
    "floatShares": 4166180,
-   "floatPct": 29.07
+   "floatPct": 29.07,
+   "price": 8000
   },
   {
    "no": 2362,
@@ -242,7 +244,9 @@
     }
    ],
    "floatShares": 2250000,
-   "floatPct": 31.84
+   "floatPct": 31.84,
+   "listDate": "2026-12-23",
+   "price": 11500
   },
   {
    "no": 2356,
@@ -465,12 +469,13 @@
    "proportional": "1047:1",
    "open38": 40150,
    "open": 40150,
-   "high": 54100,
+   "high": 56800,
    "low": 38000,
-   "close": 48050,
+   "close": 55100,
    "priceCheck": false,
    "priceSource": "naver",
-   "priceFinal": false
+   "priceFinal": true,
+   "close38": 56000
   },
   {
    "no": 2350,
