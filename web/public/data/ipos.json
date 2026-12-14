@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T12:51+09:00",
+ "updatedAt": "2026-12-14T23:09+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -219,7 +219,8 @@
    ],
    "floatShares": 4166180,
    "floatPct": 29.07,
-   "price": 8000
+   "price": 8000,
+   "listDate": "2026-12-24"
   },
   {
    "no": 2362,
@@ -247,7 +248,9 @@
    "floatShares": 2250000,
    "floatPct": 31.84,
    "listDate": "2026-12-23",
-   "price": 11500
+   "price": 11500,
+   "instCompetition": "879.92:1",
+   "lockupPct": 1.07
   },
   {
    "no": 2356,
@@ -435,7 +438,16 @@
    "lockupPct": 0.0,
    "subCompetition": "291:1",
    "proportional": "291:1",
-   "listDate": "2026-12-14"
+   "listDate": "2026-12-14",
+   "open38": 2315,
+   "close38": 1852,
+   "open": 2315,
+   "high": 2400,
+   "low": 1848,
+   "close": 1851,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": true
   },
   {
    "no": 2343,
