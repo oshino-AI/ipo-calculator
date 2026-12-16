@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:35+09:00",
+ "updatedAt": "2026-12-16T11:54+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -109,6 +109,34 @@
     {
      "name": "대신증권",
      "limit": null
+    }
+   ]
+  },
+  {
+   "no": 2366,
+   "name": "제이앤티지",
+   "market": "코스닥",
+   "code": "450550",
+   "industry": "그외 기타 분류안된 비금속 광물제품 제조업",
+   "subStart": "2027-01-13",
+   "subEnd": "2027-01-14",
+   "demandStart": "2027-01-04",
+   "demandEnd": "2027-01-08",
+   "allocDate": "2027-01-18",
+   "payDate": "2027-01-18",
+   "refundDate": "2027-01-18",
+   "bandLow": 21000,
+   "bandHigh": 26000,
+   "depositRate": 50,
+   "offerShares": 3860000,
+   "underwriters": [
+    {
+     "name": "대신증권",
+     "limit": 28000
+    },
+    {
+     "name": "NH투자증권",
+     "limit": 9600
     }
    ]
   },
