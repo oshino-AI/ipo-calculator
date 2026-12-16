@@ -1,7 +1,37 @@
 {
- "updatedAt": "2026-12-16T13:53+09:00",
+ "updatedAt": "2026-12-16T20:45+09:00",
  "warnings": [],
  "ipos": [
+  {
+   "no": 2363,
+   "name": "피지티",
+   "market": "코스닥",
+   "code": "483490",
+   "industry": "그 외 기타 화학제품 제조업",
+   "subStart": "2027-01-26",
+   "subEnd": "2027-01-27",
+   "demandStart": "2027-01-15",
+   "demandEnd": "2027-01-21",
+   "allocDate": "2027-01-29",
+   "payDate": "2027-01-29",
+   "refundDate": "2027-01-29",
+   "bandLow": 15000,
+   "bandHigh": 18000,
+   "depositRate": 50,
+   "offerShares": 1400000,
+   "underwriters": [
+    {
+     "name": "한국투자증권",
+     "limit": 5500
+    },
+    {
+     "name": "유안타증권",
+     "limit": 1500
+    }
+   ],
+   "floatShares": 3433479,
+   "floatPct": 24.97
+  },
   {
    "no": 2364,
    "name": "범한메카텍(구.두산메카텍)",
@@ -163,36 +193,6 @@
      "limit": 225000
     }
    ]
-  },
-  {
-   "no": 2363,
-   "name": "피지티",
-   "market": "코스닥",
-   "code": "483490",
-   "industry": "그 외 기타 화학제품 제조업",
-   "subStart": "2026-12-17",
-   "subEnd": "2026-12-18",
-   "demandStart": "2026-12-08",
-   "demandEnd": "2026-12-14",
-   "allocDate": "2026-12-22",
-   "payDate": "2026-12-22",
-   "refundDate": "2026-12-22",
-   "bandLow": 18000,
-   "bandHigh": 20000,
-   "depositRate": 50,
-   "offerShares": 1400000,
-   "underwriters": [
-    {
-     "name": "한국투자증권",
-     "limit": 5500
-    },
-    {
-     "name": "유안타증권",
-     "limit": 1500
-    }
-   ],
-   "floatShares": 3433479,
-   "floatPct": 24.97
   },
   {
    "no": 2355,
