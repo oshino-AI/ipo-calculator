@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T01:32+09:00",
+ "updatedAt": "2026-12-21T14:42+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -350,7 +350,15 @@
    "instCompetition": "83.81:1",
    "lockupPct": 0.08,
    "subCompetition": "1.60:1",
-   "proportional": "3:1"
+   "proportional": "3:1",
+   "open38": 17700,
+   "open": 17700,
+   "high": 23200,
+   "low": 16150,
+   "close": 17230,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": false
   },
   {
    "no": 2358,
