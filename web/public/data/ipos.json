@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:42+09:00",
+ "updatedAt": "2026-12-21T19:59+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -354,11 +354,12 @@
    "open38": 17700,
    "open": 17700,
    "high": 23200,
-   "low": 16150,
-   "close": 17230,
+   "low": 12030,
+   "close": 12030,
    "priceCheck": false,
    "priceSource": "naver",
-   "priceFinal": false
+   "priceFinal": true,
+   "close38": 12680
   },
   {
    "no": 2358,
