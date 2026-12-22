@@ -1,7 +1,31 @@
 {
- "updatedAt": "2026-12-22T04:59+09:00",
+ "updatedAt": "2026-12-22T15:45+09:00",
  "warnings": [],
  "ipos": [
+  {
+   "no": 2367,
+   "name": "바이다",
+   "market": "코스닥",
+   "code": "489620",
+   "industry": "그 외 기타 전자부품 제조업",
+   "subStart": "2027-02-02",
+   "subEnd": "2027-02-03",
+   "demandStart": "2027-01-25",
+   "demandEnd": "2027-01-29",
+   "allocDate": "2027-02-05",
+   "payDate": "2027-02-05",
+   "refundDate": "2027-02-05",
+   "bandLow": 7000,
+   "bandHigh": 9000,
+   "depositRate": 50,
+   "offerShares": 2200000,
+   "underwriters": [
+    {
+     "name": "NH투자증권",
+     "limit": 22000
+    }
+   ]
+  },
   {
    "no": 2363,
    "name": "피지티",
@@ -314,7 +338,15 @@
    "instCompetition": "217.02:1",
    "lockupPct": 1.85,
    "subCompetition": "41.38:1",
-   "proportional": "83:1"
+   "proportional": "83:1",
+   "open38": 17310,
+   "open": 17310,
+   "high": 18490,
+   "low": 8500,
+   "close": 8670,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": true
   },
   {
    "no": 2353,
