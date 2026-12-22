@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:45+09:00",
+ "updatedAt": "2026-12-22T19:36+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -136,7 +136,9 @@
      "name": "한국투자증권",
      "limit": 31000
     }
-   ]
+   ],
+   "floatShares": 6929055,
+   "floatPct": 28.73
   },
   {
    "no": 2360,
@@ -164,7 +166,9 @@
      "name": "대신증권",
      "limit": null
     }
-   ]
+   ],
+   "floatShares": 3232320,
+   "floatPct": 38.84
   },
   {
    "no": 2366,
@@ -192,7 +196,9 @@
      "name": "NH투자증권",
      "limit": 9600
     }
-   ]
+   ],
+   "floatShares": 5042794,
+   "floatPct": 27.28
   },
   {
    "no": 2365,
@@ -346,7 +352,8 @@
    "close": 8670,
    "priceCheck": false,
    "priceSource": "naver",
-   "priceFinal": true
+   "priceFinal": true,
+   "close38": 8670
   },
   {
    "no": 2353,
