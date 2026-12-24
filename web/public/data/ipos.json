@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:39+09:00",
+ "updatedAt": "2026-12-24T15:08+09:00",
  "warnings": [],
  "ipos": [
   {
@@ -113,6 +113,30 @@
    ],
    "floatShares": 11658971,
    "floatPct": 37.71
+  },
+  {
+   "no": 2368,
+   "name": "비앤비코리아",
+   "market": "코스닥",
+   "code": "219730",
+   "industry": "화장품 제조업",
+   "subStart": "2027-01-21",
+   "subEnd": "2027-01-22",
+   "demandStart": "2027-01-12",
+   "demandEnd": "2027-01-18",
+   "allocDate": "2027-01-26",
+   "payDate": "2027-01-26",
+   "refundDate": "2027-01-26",
+   "bandLow": 60000,
+   "bandHigh": 70000,
+   "depositRate": 50,
+   "offerShares": 2053000,
+   "underwriters": [
+    {
+     "name": "미래에셋증권",
+     "limit": 30500
+    }
+   ]
   },
   {
    "no": 2361,
@@ -280,7 +304,15 @@
    "price": 8000,
    "listDate": "2026-12-24",
    "subCompetition": "123.88:1",
-   "proportional": "248:1"
+   "proportional": "248:1",
+   "open38": 25300,
+   "open": 25300,
+   "high": 28800,
+   "low": 17310,
+   "close": 21450,
+   "priceCheck": false,
+   "priceSource": "naver",
+   "priceFinal": false
   },
   {
    "no": 2362,
